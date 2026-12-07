@@ -1,0 +1,12 @@
+[package]
+name = "ram_okuyucu"
+version = "0.1.0"
+edition = "2021"
+description = "Aktif RAM okuyucu ve canlı bellek olayları izleyici (Windows Native Win32 FFI)"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = false
